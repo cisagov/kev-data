@@ -32,6 +32,17 @@ jobs:
           echo "Downloading JSON from $JSON_URL..."
           curl --retry 3 --retry-delay 5 --connect-timeout 30 --max-time 60 -fSLo "${JSON_FILE}.tmp" "$JSON_URL"
 
+          python3 - "${CSV_FILE}.tmp" "${JSON_FILE}.tmp" <<'PY'
+          import csv, json, sys
+
+          with open(sys.argv[1], encoding="utf-8-sig", newline="") as f:
+              rows = sum(1 for _ in csv.DictReader(f))
+          with open(sys.argv[2], encoding="utf-8-sig") as f:
+              count = len(json.load(f)["vulnerabilities"])
+          if abs(rows - count) > 50:
+              sys.exit(f"KEV files disagree: csv={rows} json={count}")
+          PY
+
           changed_files=""
 
           if [ ! -f "$CSV_FILE" ] || ! cmp -s "${CSV_FILE}.tmp" "$CSV_FILE"; then
