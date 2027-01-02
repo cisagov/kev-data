@@ -12,7 +12,7 @@ Additionally, this repo also contains the most current [JSON schema](known_explo
 
 ## Update schedule
 
-This repository is updated whenever the [KEV](https://cisa.gov/KEV) is updated. Technically, this repo is updated shortly after the canonical source at cisa.gov is updated, which typically happens weekdays during normal US Eastern business hours when there are new or updated KEV entries. Users should expect both sources ([cisa.gov](https://cisa.gov/KEV) and [github.com](https://github.com/cisagov/kev-data/blob/main/README.md)) to be synchronized within minutes of each other.
+This repository is updated whenever the [KEV](https://cisa.gov/KEV) is updated. Technically, this repo is updated shortly after the canonical source at cisa.gov is updated, which typically happens weekdays during normal US Eastern business hours when there are new or updated KEV entries. Users should expect both sources ([cisa.gov](https://cisa.gov/KEV) and [github.com](https://github.com/cisagov/kev-data)) to be synchronized within minutes of each other.
 
 The JSON schema will also remain in sync, though that file is not expected to be updated frequently (perhaps a few times per year).
 
