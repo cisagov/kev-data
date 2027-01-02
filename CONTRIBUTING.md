@@ -1,6 +1,6 @@
 # Contributing to kev-data
 
-Thank you so much for your interest in making CISA's Known Exploited Vulnerabilities catalog better! This repo is a mirror of the official source of KEV data, at [https://www.cisa.gov/known-exploited-vulnerabilities-catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) (which is short linked at [https://cisa.gov/KEV](https://cisa.gov)).
+Thank you so much for your interest in making CISA's Known Exploited Vulnerabilities catalog better! This repo is a mirror of the official source of KEV data, at [https://www.cisa.gov/known-exploited-vulnerabilities-catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) (which is short linked at [https://cisa.gov/KEV](https://cisa.gov/KEV)).
 
 ## Expected Issues
 
